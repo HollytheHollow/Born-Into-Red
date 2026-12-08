@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: f00d93036dd33024eb4fdcc6413b1017
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -955242148731244363
+    second: Title lockup_0
+  - first:
+      213: -427661747407411074
+    second: Title lockup_1
+  - first:
+      213: 4225872430390684388
+    second: Title lockup_2
+  - first:
+      213: -6742554987013318496
+    second: Title lockup_3
+  - first:
+      213: -419584268111303682
+    second: Title lockup_4
+  - first:
+      213: 891492402320058123
+    second: Title lockup_5
+  - first:
+      213: -5348199392280921076
+    second: Title lockup_6
+  - first:
+      213: 6830961882708595505
+    second: Title lockup_7
+  - first:
+      213: 7492168606239719933
+    second: Title lockup_8
+  - first:
+      213: 9054869324560532087
+    second: Title lockup_9
+  - first:
+      213: 1800817368757896164
+    second: Title lockup_10
+  - first:
+      213: -6225467200438665082
+    second: Title lockup_11
+  - first:
+      213: 8386340938645199155
+    second: Title lockup_12
+  - first:
+      213: -5599785368160682182
+    second: Title lockup_13
+  - first:
+      213: 2058775362246113611
+    second: Title lockup_14
+  - first:
+      213: -1091692125233840001
+    second: Title lockup_15
+  - first:
+      213: -7497569642575128565
+    second: Title lockup_16
+  - first:
+      213: -101208186083135540
+    second: Title lockup_17
+  - first:
+      213: -2970976620782351086
+    second: Title lockup_18
+  - first:
+      213: 774628354654970577
+    second: Title lockup_19
+  - first:
+      213: 6313128287803931884
+    second: Title lockup_20
+  - first:
+      213: -5989001748207107640
+    second: Title lockup_21
+  - first:
+      213: 2047416314179236340
+    second: Title lockup_22
+  - first:
+      213: -4865334593237901608
+    second: Title lockup_23
+  - first:
+      213: 4520495906640211193
+    second: Title lockup_24
+  - first:
+      213: -7834397254251732774
+    second: Title lockup_25
+  - first:
+      213: -1391304935348466496
+    second: Title lockup_26
+  - first:
+      213: 5059479999038758117
+    second: Title lockup_27
+  - first:
+      213: -3488585566872663242
+    second: Title lockup_28
+  - first:
+      213: -3869262989584425839
+    second: Title lockup_29
+  - first:
+      213: -748735929754789320
+    second: Title lockup_30
+  - first:
+      213: -6421419512503509888
+    second: Title lockup_31
+  - first:
+      213: 5828355848811189027
+    second: Title lockup_32
+  - first:
+      213: 7011048013292665147
+    second: Title lockup_33
+  - first:
+      213: -5854926114632567243
+    second: Title lockup_34
+  - first:
+      213: -3886309001714830639
+    second: Title lockup_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Title lockup_0
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 294
+        width: 50
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0b46aa35c4eb2f0800000000000000
+      internalID: -955242148731244363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7822c518e3a01af0800000000000000
+      internalID: -427661747407411074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_2
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaad87f59055aa30800000000000000
+      internalID: 4225872430390684388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_3
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8588086f1ad62a0800000000000000
+      internalID: -6742554987013318496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_4
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb22e9c4565d2af0800000000000000
+      internalID: -419584268111303682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_5
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b072f38dd973f5c00800000000000000
+      internalID: 891492402320058123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_6
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cb22b1df067c5b0800000000000000
+      internalID: -5348199392280921076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_7
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133541de3a37cce50800000000000000
+      internalID: 6830961882708595505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_8
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df18044f6a789f760800000000000000
+      internalID: 7492168606239719933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_9
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772030a0dab59ad70800000000000000
+      internalID: 9054869324560532087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_10
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e30b221bd9cdf810800000000000000
+      internalID: 1800817368757896164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_11
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680020da092ba99a0800000000000000
+      internalID: -6225467200438665082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_12
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3395345a6a4426470800000000000000
+      internalID: 8386340938645199155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_13
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f3a5860e09942b0800000000000000
+      internalID: -5599785368160682182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_14
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49710bb84d329c10800000000000000
+      internalID: 2058775362246113611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_15
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70885fcbc789d0f0800000000000000
+      internalID: -1091692125233840001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_16
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b089e87422843f790800000000000000
+      internalID: -7497569642575128565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_17
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf2724e0bf689ef0800000000000000
+      internalID: -101208186083135540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_18
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d074a1188f4c6d0800000000000000
+      internalID: -2970976620782351086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_19
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2a728626800ca00800000000000000
+      internalID: 774628354654970577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_20
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecf508babcbc9750800000000000000
+      internalID: 6313128287803931884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_21
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 294
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c10cee14aac2eca0800000000000000
+      internalID: -5989001748207107640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_22
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f13ef14a42e96c10800000000000000
+      internalID: 2047416314179236340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_23
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de92a017fbda7cb0800000000000000
+      internalID: -4865334593237901608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_24
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 294
+        width: 51
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fca5e393170cbe30800000000000000
+      internalID: 4520495906640211193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_25
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0a707a431a64390800000000000000
+      internalID: -7834397254251732774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_26
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc8e42688711bce0800000000000000
+      internalID: -1391304935348466496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec16eab042e63640800000000000000
+      internalID: 5059479999038758117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_28
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b000609ed069fc0800000000000000
+      internalID: -3488585566872663242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_29
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 210
+        width: 48
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c114bafcd9d4ac0800000000000000
+      internalID: -3869262989584425839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_30
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ad46c83a4fb95f0800000000000000
+      internalID: -748735929754789320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_31
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 210
+        width: 48
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c577bb9f882e6a0800000000000000
+      internalID: -6421419512503509888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_32
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 210
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32316f8b3ca72e050800000000000000
+      internalID: 5828355848811189027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 69
+        width: 127
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39748f950f3c4160800000000000000
+      internalID: 7011048013292665147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_34
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 30
+        width: 318
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536fa2f28bf1fbea0800000000000000
+      internalID: -5854926114632567243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Title lockup_35
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 69
+        width: 127
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d27261bd8e011ac0800000000000000
+      internalID: -3886309001714830639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Title lockup_0: -955242148731244363
+      Title lockup_1: -427661747407411074
+      Title lockup_10: 1800817368757896164
+      Title lockup_11: -6225467200438665082
+      Title lockup_12: 8386340938645199155
+      Title lockup_13: -5599785368160682182
+      Title lockup_14: 2058775362246113611
+      Title lockup_15: -1091692125233840001
+      Title lockup_16: -7497569642575128565
+      Title lockup_17: -101208186083135540
+      Title lockup_18: -2970976620782351086
+      Title lockup_19: 774628354654970577
+      Title lockup_2: 4225872430390684388
+      Title lockup_20: 6313128287803931884
+      Title lockup_21: -5989001748207107640
+      Title lockup_22: 2047416314179236340
+      Title lockup_23: -4865334593237901608
+      Title lockup_24: 4520495906640211193
+      Title lockup_25: -7834397254251732774
+      Title lockup_26: -1391304935348466496
+      Title lockup_27: 5059479999038758117
+      Title lockup_28: -3488585566872663242
+      Title lockup_29: -3869262989584425839
+      Title lockup_3: -6742554987013318496
+      Title lockup_30: -748735929754789320
+      Title lockup_31: -6421419512503509888
+      Title lockup_32: 5828355848811189027
+      Title lockup_33: 7011048013292665147
+      Title lockup_34: -5854926114632567243
+      Title lockup_35: -3886309001714830639
+      Title lockup_4: -419584268111303682
+      Title lockup_5: 891492402320058123
+      Title lockup_6: -5348199392280921076
+      Title lockup_7: 6830961882708595505
+      Title lockup_8: 7492168606239719933
+      Title lockup_9: 9054869324560532087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

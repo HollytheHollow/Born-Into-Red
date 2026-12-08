@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd1f3adc9c64c144b2a82eec7417c86, type: 3}
+  m_Name: Axe
+  m_EditorClassIdentifier: Assembly-CSharp::CombatAttackDefinition
+  kind: 3
+  damage: 22
+  animationDuration: 0.7
+  recoveryDelay: 0.7
+  creationCost: 30
+  killHealing: 0
+  hitboxSize: {x: 2, y: 2}
+  hitboxOffset: {x: 0, y: 0}
+  maxDurability: 25
+  attackPrefab: {fileID: 6446580195571494388, guid: 9000fbaa4d971a346b868bef2d1c3cc9, type: 3}

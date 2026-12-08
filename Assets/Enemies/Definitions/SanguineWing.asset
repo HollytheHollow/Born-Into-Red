@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40414a848a892e149b8c1a8e3de8727f, type: 3}
+  m_Name: SanguineWing
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDefinition
+  enemyName: Sanguine Wing
+  rank: 2
+  maxHealth: 160
+  damage: 15
+  killHealing: 30
+  healingOnHit: 15
+  difficultyPoints: 3
+  movement: 1
+  attack: 2
+  moveSpeed: 2.5
+  detectionRange: 10
+  patrolDistance: 3
+  attackRange: 1.8
+  attackWindup: 0.6
+  attackRecovery: 1.2
+  contactInterval: 0.8
+  tint: {r: 0.77, g: 0.18, b: 0.29, a: 1}
